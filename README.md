@@ -9,6 +9,7 @@ The proposed framework integrates different learning architectures to analyse ph
 The system classifies stress into three categories:
 
 ### * Non-Stress
+* Non Stress
 * Moderate Stress
 * High Stress
 
