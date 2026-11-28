@@ -7,13 +7,11 @@ This project presents a robust stress detection system using an Out-of-Fold (OOF
 The proposed framework integrates different learning architectures to analyse physiological features and classify stress levels while reducing data leakage and improving generalisation.
 
 The system classifies stress into three categories:
-
-### * Non-Stress
 * Non Stress
 * Moderate Stress
 * High Stress
 
-Key Contributions (Novelty)
+## Key Contributions (Novelty)
 
 * ✔ Out-of-Fold (OOF) stacking to minimise data leakage during meta-learner training.
 * ✔ Hybrid ML + DL ensemble combining traditional machine learning and advanced deep learning architectures.
