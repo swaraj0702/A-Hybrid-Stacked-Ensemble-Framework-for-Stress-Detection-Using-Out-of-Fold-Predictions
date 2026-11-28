@@ -24,7 +24,7 @@ Key Contributions (Novelty)
 
 This framework is designed as an integrated approach to physiological stress classification and is suitable for M.Tech dissertation research and potential conference publication.
 
-Models Used
+### Models Used
 
 Base Models
 
@@ -48,7 +48,7 @@ OOF Stacking Strategy
 
 This approach ensures that the meta-learner is trained on predictions generated from samples that were not used to train the corresponding base models.
 
-Dataset Description
+### Dataset Description
 
 The dataset consists of processed physiological features derived from:
 
@@ -74,7 +74,7 @@ For the deep learning architectures (GRU, LSTM and Transformer V2), the 48 input
 
 Note: Raw physiological sensor data is not shared due to privacy considerations. The system uses processed and engineered features for model training and evaluation.
 
-Final Output (Cell 11)
+### Final Output (Cell 11)
 
 For each input sample, the system generates:
 
